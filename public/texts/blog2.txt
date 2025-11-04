@@ -1,0 +1,10 @@
+In October 2025, the Nobel Prize in Physics was awarded to three U.S.-based scientists – John Clarke, Michel H. Devoret and John M. Martinis – “for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit.” 
+
+
+Their pioneering work, initiated in the mid-1980s, brought quantum phenomena — once confined to the microscopic world of atoms and electrons — into tangible, macroscopic circuits. These experiments revealed how quantum tunnelling can occur in superconducting circuits, and how energy quantisation can be observed in devices larger than individual particles. 
+
+
+The implications are profound: they lay the groundwork for quantum technologies such as quantum computers, advanced sensors and next-generation electronics. Their achievement bridges deep theoretical physics with practical engineering, reinforcing the idea that the bizarre rules of quantum mechanics can underlie everyday technology. 
+
+
+At a time when the world seeks new computational paradigms beyond classical silicon, this recognition emphasises the value of fundamental research. It stands as a reminder that breakthroughs in physics may quietly shift the basis of technology decades ahead. The 2025 laureates’ work is a gateway into a future where quantum behaviours scale up and find real-world applications.

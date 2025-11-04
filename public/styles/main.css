@@ -1,0 +1,287 @@
+
+/* ----------------- NAV BAR ------------------ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+
+}
+
+main{
+    margin-top: 105px;
+    width: 100%;
+    min-height: 80vh;
+}
+
+.site-name{
+    display: flex;
+    justify-content: center;
+    background-color: #6B3F69;
+    color: white;
+    font-size: 1rem;
+    height: 60px;
+    align-items: center;
+
+}
+
+.nav-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    height: 60px;
+    background-color: #8D5F8C;
+}
+.nav-container a{
+    text-decoration: none;
+    font-size: 1rem;
+    font-family: 'Trebuchet MS', sans-serif;
+    width: 80px;
+    height: 25px;
+    border-radius: 20px;
+    background-color: rgb(59, 58, 56);
+    color: white;
+    text-align: center;
+    padding-top: 2px;
+    transition: 0.4s;
+}
+
+.nav-container a:hover{
+    background-color: black;
+}
+
+.nav-container a.active{
+    background-color: rgb(20, 9, 140);
+}
+
+.nav-container form input{
+    border-radius: 5px;
+    height: 25px;
+}
+
+.search-button{
+    background-color: rgb(6, 115, 6);
+    color: white;
+    font-family: 'Trebuchet MS', sans-serif;
+    width: 80px;
+    transition: 0.4s;
+}
+
+.search-button:hover{
+    background-color: rgb(3, 54, 3);
+}
+
+
+/* -------------------------HOME------------------------------------------ */
+
+.your-post{
+    display: flex;
+    flex-direction: column;
+    padding: 40px 40px;
+    gap: 10px;
+    background-color: #cdaacc;
+    text-align: justify;
+    font-family: 'Trebuchet MS', sans-serif;
+ 
+}
+
+.your-post h2{
+    color: rgb(81, 23, 23);
+}
+.your-post p{
+    background-color: aliceblue;
+    padding: 20px 20px;
+    border-radius: 10px;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.topics{
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    background-color: #b483b4;
+    padding: 40px 40px;
+    gap: 10px;
+
+    font-family: 'Trebuchet MS', sans-serif;
+}
+.topics ul {
+    font-size: 1rem;
+    padding: 10px 20px;
+    
+}
+
+.topics h2{
+    color: rgb(81, 23, 23);
+    
+}
+
+/* ------------------------NEW BLOG--------------------------------------- */
+
+.new-blog{
+    display: flex;
+    flex-direction: column;
+    background-color: #cdaacc;
+    padding: 40px 40px;
+    gap: 10px;
+    font-family: 'Trebuchet MS', sans-serif;
+
+}
+
+textarea{
+    resize: none;
+    border-radius: 10px;
+    font-family: 'Trebuchet MS', sans-serif;
+    padding: 10px;
+    
+}
+
+.new-blog input{
+    text-align: center;
+    width:70px;
+    height: 30px;
+    border-radius: 40px;
+    background-color: green;
+    color: white;
+    font-family: 'Trebuchet MS', sans-serif;
+    transition: 0.4s;
+
+}
+.new-blog input:hover{
+    background-color: rgb(15, 82, 15);
+}
+
+
+.blog-list{
+    display: flex;
+    flex-direction: column;
+    background-color: #A376A2;
+    padding: 40px 40px;
+    gap: 10px;
+    
+    font-family: 'Trebuchet MS', sans-serif;  
+}
+.blog-list p{
+    font-size: 0.8rem;
+    padding-left: 5px;
+    padding-bottom: 10px;
+}
+
+.blog-list ul{
+    padding: 0px 20px;
+}
+.blogs{
+    text-decoration: none;
+}
+
+
+.delete-btn{
+    text-align: center;
+    width:70px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: rgb(241, 12, 12);
+    color: white;
+    font-family: 'Trebuchet MS', sans-serif;
+    transition: 0.4s;
+
+}
+.delete-btn:hover{
+    background-color: rgb(132, 23, 23);
+}
+
+
+
+/* -------------------------ABOUT------------------------------------------ */
+.about{
+    display: flex;
+    flex-direction: column;
+    background-color: #cdaacc;
+    padding: 40px 40px;
+    gap: 10px;
+    height: 80vh;
+    text-align: justify;
+}
+
+.about h3{
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 1.5rem;
+}
+
+.about p{
+    font-family: 'Trebuchet MS', sans-serif;
+    color: rgb(81, 23, 23);
+    width: 500px;
+    line-height: 20px ;
+
+}
+
+/*-------------------------CONTACT--------------------------------------- */
+.contact{
+    display: flex;
+    flex-direction: column;
+    background-color: #cdaacc;
+    padding: 40px 40px;
+    gap: 10px;
+    height: 80vh;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.contact ul{
+    color: rgb(81, 23, 23);
+    padding: 0px 20px;
+
+}
+
+
+
+/* -------------------------FOOTER------------------------------------- */
+footer{
+    clear: both;
+    justify-content: center;
+    background-color: #DDC3C3;
+    font-family:'Times New Roman', Times, serif;
+
+}
+
+.foot1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:30px;
+    padding: 10px 10px;
+    color:rgb(81, 23, 23);
+}
+.foot1 a{
+    text-decoration: none;
+    color: rgb(81, 23, 23);
+}
+
+.foot2{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 10px 10px;
+}
+
+.foot3{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 10px 10px;
+    background-color: #6B3F69;
+    color: white;
+}

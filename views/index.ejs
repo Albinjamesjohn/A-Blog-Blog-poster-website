@@ -1,0 +1,46 @@
+<%- include("partials/header.ejs") %>
+
+
+<div class="your-post">
+    <h2>New Posts</h2>
+    <% if(textLen!==0){ %>
+        <p><%- blogText.replace(/\n/g,"<br>") %></p>
+    <% }else {%>
+        <p>new blogs will appear here..</p>
+
+        <% } %>
+
+</div>
+
+<div class="topics">
+    <h2>Select Your Search Topic</h2>
+<ul>
+    <li>Your Posts</li>
+    <li>Science & Innovations</li>
+    <li>Sports</li>
+    <li>Film</li>
+    <li>Programming</li>
+    <li>Arts</li>
+    <li>Medical</li>
+    <li>Politics</li>
+    <li>Literature</li>
+    <li>Write-ups</li>
+    <li>Others</li>
+    <li>Technology Trends</li>
+    <li>Travel & Adventure</li>
+    <li>Food & Recipes</li>
+    <li>Education & Learning</li>
+    <li>Environment & Nature</li>
+    <li>Health & Fitness</li>
+    <li>Business & Finance</li>
+    <li>Personal Growth</li>
+    <li>History & Culture</li>
+    <li>Space & Astronomy</li>
+</ul>
+
+
+</div>
+
+
+
+<%- include("partials/footer.ejs")%>

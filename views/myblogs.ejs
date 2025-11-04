@@ -1,0 +1,48 @@
+<%- include("partials/header.ejs") %>
+
+
+<% if(locals.text){ %>
+    <div class="new-blog">
+    <h3>Edit Blog</h3>
+    <form action="/post" method="post">
+        <textarea name="blog" rows="20" cols="80" ><%= text %> </textarea> 
+        <br> <br>
+        <input type="submit" value="POST">
+    </form>
+    <button class="delete-btn" href="#" onclick="window.location.href='/delete' ">Delete Blog</button>
+   
+</div>
+
+<% } else { %>
+
+<div class="new-blog">
+    <h3>Create New Blog</h3>
+    <form action="/post" method="post">
+        <textarea name="blog" rows="20" cols="80"  type="text" placeholder="Write your blog here....." > </textarea> <br> <br>
+        <input type="submit" value="POST">
+    </form>
+   
+</div>
+
+<% } %>
+
+
+<div class="blog-list">
+    <h3>Your Blogs</h3>
+    <p>(Click to Edit)</p>
+    <ul>
+
+    <% files.forEach(file => {%>
+
+        <li>
+            <a class="blogs" href="#" onclick="window.location.href='/edit' "> <%= file %></a>
+        </li>
+        
+    <% }); %>
+</ul>
+
+</div>
+
+
+
+<%- include("partials/footer.ejs") %>

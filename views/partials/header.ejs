@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/main.css">
+    
+    <title>A-Blog</title>
+</head>
+<header>
+    <div class="site-name">
+        <h2>A-BLOG</h2>
+    </div>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="<%= page==='home' ? 'active':''  %>">Home</a>
+            <a href="/myblogs" class="<%= page==='myblog' ? 'active':'' %>">My Blogs</a>
+            <a href="/about" class="<%= page==='about' ? 'active':''  %>">About</a>
+            <a href="/contact"  class="<%= page==='contact' ? 'active':''  %>">Contact</a>
+
+            <form>
+                <input type="text" placeholder="Blogs" name="Search">
+                <input class="search-button" type="submit" value="Search">
+
+            </form>
+        </div>
+    </nav>
+    
+</header>
+<main>
+
+
