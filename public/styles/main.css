@@ -122,20 +122,21 @@ main{
     display: flex;
     align-items: start;
     flex-direction: column;
-    background-color: #6f4a6f;
+    background-color: #a163a1;
     padding: 40px 40px;
     gap: 10px;
     font-family: 'Trebuchet MS', sans-serif;
 }
 
 .topics2 h2{
-    color: rgb(81, 23, 23);
+    color: rgb(131, 9, 9);
     
 }
 
 .topics2 ul {
     font-size: 1rem;
     padding: 10px 20px;
+    line-height: 1.5;
     
 }
 

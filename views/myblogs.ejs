@@ -32,13 +32,13 @@
     <p>(Click to Edit)</p>
     <ul>
 
-    <% files.forEach(file => {%>
+    <% blogs.forEach(blog =>{%>
 
         <li>
-            <a class="blogs" href="/edit/<%= file %>"> <%= file %></a>
+            <a class="blogs" href="/edit/<%= blog.filename %>"> <%= blog.heading %></a>
         </li>
         
-    <% }); %>
+    <% })%>
 </ul>
 
 </div>

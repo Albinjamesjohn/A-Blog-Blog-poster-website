@@ -16,9 +16,37 @@ app.use(express.static("public"));
 
 
 const folder=path.join(__dirname,"public","texts");
+const blogData=[];
 
 //home page blog showing
+fs.readdir(folder,(err,files)=>{
+    if(err){
+        console.error(err);
+        return;
+    }
+    
+    //iterate over each file
+    files.forEach((file,index) => {
+        const bFile=path.join(folder,file);
 
+        fs.readFile(bFile,'utf8',(err,data)=>{
+            if(err){
+                console.error(err);
+                return;
+            }
+            //takes the first 40 characters as heading
+            blogData.push({
+                filename:file,
+                heading:data.slice(0,40)
+            });
+
+            //check if last file finish reading
+            if(blogData.length===files.length){
+                app.locals.blogs=blogData;
+            }
+        });
+    });
+});
 
 
 //read files in the text folder
