@@ -15,18 +15,20 @@ app.set("view engine", "ejs");
 app.use(express.static("public"));
 
 
-//read files in the text folder
 const folder=path.join(__dirname,"public","texts");
 
+//home page blog showing
+
+
+
+//read files in the text folder
 fs.readdir(folder,(err,files)=>{
     if(err){
         console.log(err);
         return res.status(500).send("Unable to read folder");
     }
-    app.locals.files=files; 
+    app.locals.files=files;
 });
-
-
 
 
 //read blogs for edit
@@ -43,8 +45,6 @@ function blogEdit(filename,callback){
     });
 
 }
-
-
 
 //delete blog
 
@@ -111,16 +111,18 @@ app.post("/post",(req,res)=>{
 });
 
 
-app.get("/edit",(req,res)=>{
+app.get("/edit/:filename",(req,res)=>{
 
-    const textData="blogText.txt";
+    const filename=req.params.filename;
+    // console.log(filename);
+    
 
-    blogEdit(textData,(err,content)=>{
+    blogEdit(filename,(err,content)=>{
         if(err){
             console.error(err);
         }else{
             // console.log(content);
-            res.render("myblogs.ejs",{page:"myblog",text:content});
+            res.render("myblogs.ejs",{page:"myblog",text:content,filename:filename});
         }
     });
 

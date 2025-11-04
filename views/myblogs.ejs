@@ -35,7 +35,7 @@
     <% files.forEach(file => {%>
 
         <li>
-            <a class="blogs" href="#" onclick="window.location.href='/edit' "> <%= file %></a>
+            <a class="blogs" href="/edit/<%= file %>"> <%= file %></a>
         </li>
         
     <% }); %>
